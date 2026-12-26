@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.keralaspicesonline.com	TRUE	/	FALSE	1999999999	PHPSESSID	a6rg2jtoambll2i99e0qtdism7
+www.keralaspicesonline.com	TRUE	/	FALSE	1999999999	woocommerce_items_in_cart	1
+www.keralaspicesonline.com	TRUE	/	FALSE	1999999999	wp_woocommerce_session_3dbbe0fef5fc866f7b0fec191df33c98	t_19cf200b2db2cc938d2016dd197d28%7C1798465096%7C1798378696%7C095d4e6407a4f172091b0bb49e144e11
+www.keralaspicesonline.com	TRUE	/	FALSE	1999999999	pys_atc_pending	348f7e4e-e021-4712-9d82-2d042feafc29
+www.keralaspicesonline.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+www.keralaspicesonline.com	TRUE	/	FALSE	1999999999	woocommerce_cart_hash	0fa23b43bd9d3d7ddf140efb67b06e95
+
